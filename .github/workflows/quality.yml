@@ -17,6 +17,9 @@ jobs:
     runs-on: ubuntu-latest
     env:
       ACCOUNT_PRIVATE_KEY_1: "0x0000000000000000000000000000000000000000000000000000000000000001"
+      # These tests do not use the gltest pytest plugin. New gltest releases
+      # validate the live network config at collection time and can stop them.
+      PYTEST_DISABLE_PLUGIN_AUTOLOAD: "1"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

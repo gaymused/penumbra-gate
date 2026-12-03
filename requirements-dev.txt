@@ -10,4 +10,7 @@
 #
 # The contracts themselves have NO dependencies -- they are single-file GenVM
 # programs whose only import is `from genlayer import *`, provided by the runner.
-genlayer-test
+# Versions from the last green GitHub Actions run (37149659370).
+# Newer SDK releases changed TransactionStatus and gltest config validation.
+genlayer-test==0.29.2
+genlayer-py==0.16.3
